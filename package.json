@@ -1,0 +1,21 @@
+{
+  "name": "wedding-invite",
+  "version": "1.0.0",
+  "description": "Self-contained wedding-invite hero component for Next.js (eucalyptus background + Brittany Signature font embedded as data URIs).",
+  "private": true,
+  "type": "module",
+  "main": "index.jsx",
+  "sideEffects": false,
+  "peerDependencies": {
+    "next": ">=13",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "wedding",
+    "component"
+  ],
+  "license": "UNLICENSED"
+}
